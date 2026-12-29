@@ -1,7 +1,3 @@
-> [!IMPORTANT]  
-> This project and repository is now archived.
-> There are no further updates or fixes planned.
-
 # Biome Makeover
 [Official Documentation](https://biomemakeover.laserknights.com/)  
 [Discord](https://discord.gg/D5bNnw7)  
